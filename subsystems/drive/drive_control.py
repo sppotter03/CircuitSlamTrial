@@ -1,5 +1,6 @@
 """Mecanum-drive control for the MasterPi expansion board."""
 # Potter is editing this from RPi
+# In class right now, hope it goes well
 
 class Wheel:
     """One motor-controlled wheel in the Mecanum chassis."""
